@@ -42,14 +42,21 @@
   </b>
 </p>
 
+ 
 <p align="center">
-  I'm an MCA student at <b>GITAM, Bhubaneswar</b>, passionate about
-  building modern, responsive and user-focused applications.
+  I'm an <b>MCA student at GITAM, Bhubaneswar</b> and an aspiring
+  <b>Software Developer</b> passionate about building modern, responsive,
+  and user-friendly web applications.
 </p>
 
 <p align="center">
-  I enjoy exploring new technologies, solving problems and transforming
-  creative ideas into practical digital solutions.
+  I enjoy working with <b>JavaScript, Python, React.js, Node.js, and MongoDB</b>,
+  exploring emerging technologies, solving real-world problems, and turning
+  creative ideas into meaningful digital solutions.
+</p>
+
+<p align="center">
+  Always learning, building, and growing as a developer. 🚀
 </p>
 
 <p align="center">
