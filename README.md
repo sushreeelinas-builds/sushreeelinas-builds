@@ -102,9 +102,10 @@
   <img src="https://img.shields.io/badge/02-AI%20%26%20Technology-1A1025?style=for-the-badge&labelColor=BE185D&color=1A1025" />
 </p>
 
-- 🤖 Explore Artificial Intelligence and Machine Learning.
-- 🔗 Work with databases, APIs and backend development.
-- 🧩 Improve problem-solving and programming skills.
+- 🤖 Explore AI, Machine Learning, and emerging technologies.
+- 🧠 Apply data-driven approaches to solve real-world problems.
+- 🔗 Integrate APIs, databases, and intelligent backend systems.
+- 🚀 Continuously learn and experiment with innovative solutions.
 
 </td>
 </tr>
