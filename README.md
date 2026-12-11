@@ -50,7 +50,7 @@
 </p>
 
 <p align="center">
-  I enjoy working with <b>JavaScript, Python, React.js, Node.js, and MongoDB</b>,
+  I enjoy working with <b>JavaScript, Python, React.js, Node.js, Django, and MongoDB</b>,
   exploring emerging technologies, solving real-world problems, and turning
   creative ideas into meaningful digital solutions.
 </p>
