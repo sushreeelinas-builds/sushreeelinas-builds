@@ -527,7 +527,7 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 </p>
 
 <h3 align="center">
-  ✨ Code with Purpose. Build with Passion. Grow with Curiosity. ✨
+  🚀 Turning Ideas into Code. Transforming Code into Solutions. ✨
 </h3>
 
 
