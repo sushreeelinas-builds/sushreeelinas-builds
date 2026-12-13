@@ -471,12 +471,14 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
+
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2500&pause=900&color=F0ABFC&center=true&vCenter=true&width=550&lines=Let's+Connect+And+Create+Something+Amazing+%E2%9C%A8;Open+To+Opportunities+And+Collaboration+%F0%9F%9A%80;Together+We+Can+Build+Something+Great+%F0%9F%92%9C"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2500&pause=900&color=F0ABFC&center=true&vCenter=true&width=600&lines=Let's+Connect+And+Collaborate+%F0%9F%A4%9D;Open+To+Internships+%26+Opportunities+%F0%9F%9A%80;Always+Ready+To+Learn+And+Build+Together+%E2%9C%A8;Let's+Create+Innovative+Digital+Solutions+%F0%9F%92%BB"
     alt="Animated Connect Heading"
   />
 </p>
+
 
 
 <p align="center">
