@@ -78,9 +78,14 @@
 <!-- WHAT I DO -->
 
 <h2 align="center">💻 WHAT I DO</h2>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=800&color=F0ABFC&center=true&vCenter=true&width=750&lines=Software+Developer+in+Progress+%F0%9F%9A%80;Crafting+Responsive+%26+Interactive+Web+Apps+%F0%9F%92%BB;React.js+%7C+JavaScript+%7C+Python;Exploring+Backend+Development+%26+AI%2FML+%F0%9F%A4%96;Learning+Today%2C+Building+Tomorrow+%E2%9C%A8" alt="Typing SVG" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=900&color=F0ABFC&center=true&vCenter=true&width=850&lines=Aspiring+Software+Developer+%F0%9F%9A%80;Building+Modern+%26+Responsive+Web+Applications+%F0%9F%92%BB;React.js+%7C+JavaScript+%7C+Python;Node.js+%7C+Django+%7C+MongoDB;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Ideas+Into+Scalable+Solutions+%E2%9C%A8"
+    alt="Typing SVG"
+  />
 </p>
+
 
 <table align="center">
 <tr>
