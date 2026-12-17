@@ -1,5 +1,3 @@
-<!-- PROFILE HEADER -->
-
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:090014,50:3B0764,100:BE185D&text=SUSHREE%20ELINA%20SAHOO&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%7C%20MCA%20STUDENT&descAlignY=60&descSize=16&animation=fadeIn"/>
 </p>
@@ -21,19 +19,15 @@
 </p>
 
 
-<!-- ANIMATED INTRODUCTION -->
-
 <h1 align="center">
   👋 HELLO, I'M SUSHREE ELINA!
 </h1>
-
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=F0ABFC&center=true&vCenter=true&width=750&lines=Aspiring+Software+Developer+%F0%9F%9A%80;Full+Stack+Development+Enthusiast+%F0%9F%92%BB;AI+%26+Machine+Learning+Explorer+%F0%9F%A4%96;MCA+Student+at+GITAM+%F0%9F%8E%93"
     alt="Animated introduction"
   />
 </p>
-
 <p align="center">
   <b>
     <font color="#F0ABFC">
@@ -123,9 +117,6 @@
 
 
 
-
-<!-- ================= TECHNICAL SKILLS ================= -->
-
 <h2 align="center">⚡ TECHNICAL SKILLS</h2>
 
 <p align="center">
@@ -194,10 +185,6 @@
 </p>
 
 
-
-
-
-<!-- ================= FEATURED PROJECTS ================= -->
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
@@ -350,26 +337,17 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 
 
 
-
-
-
-<!-- ================= GITHUB ANALYTICS ================= -->
-
 <h2 align="center">📊 GITHUB ANALYTICS</h2>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2500&pause=1000&color=F0ABFC&center=true&vCenter=true&width=600&lines=My+Coding+Journey+%F0%9F%9A%80;Consistency+Creates+Progress+%E2%9C%A8;Turning+Code+Into+Impact+%F0%9F%92%BB" alt="Animated Heading"/>
 </p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC" width="100%"/>
 </p>
 
-<!-- PROFILE DETAILS -->
 
 
 <h3 align="center">✦ CONTRIBUTION OVERVIEW ✦</h3>
-
 <p align="center">
   <img
     width="75%"
@@ -377,7 +355,6 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
     alt="GitHub Contribution Activity"
   />
 </p>
-
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"
@@ -387,22 +364,16 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 
 
 
-<!-- DEVELOPER STATISTICS -->
-
 <h3 align="center">✦ DEVELOPER STATISTICS ✦</h3>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC" width="60%" />
 </p>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=1000&color=F0ABFC&center=true&vCenter=true&width=650&lines=%E2%9C%A8+MY+CODING+JOURNEY+%7C+EVERY+COMMIT+MATTERS+%E2%9C%A8;Building+Consistency+Through+Code;Learning+%7C+Creating+%7C+Growing;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Animated Developer Statistics" />
 </p>
 
 
 <!-- ROW 1: GitHub Stats + Productive Time -->
-
-
 <p align="center">
   <img
     width="35%"
@@ -417,9 +388,7 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
   />
 </p>
 
-
 <!-- PURPLE PINK DIVIDER -->
-
 <p align="center">
   <img
     width="55%"
@@ -428,7 +397,6 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 </p>
 
 <!-- ROW 2: Programming Languages -->
-
 <p align="center">
   <img
     width="35%"
@@ -442,29 +410,18 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
     alt="Most Commit Languages"
   />
 </p>
-
-
-
-
-
-
 <!-- ANIMATED FOOTER -->
-
-
 <p align="center">
   <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"/>
 </p>
 
-<!-- CONTRIBUTION STREAK -->
 
 
 <h3 align="center">🔥 CONTRIBUTION STREAK</h3>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=12&duration=2500&pause=900&color=F0ABFC&center=true&vCenter=true&width=450&lines=Consistency+Builds+Greatness+%F0%9F%9A%80;Keep+Coding.+Keep+Growing.;Every+Commit+Matters+%E2%9C%A8"
   alt="Animated Streak Heading"/>
 </p>
-
 <p align="center">
   <img
     width="55%"
@@ -472,41 +429,25 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
     alt="Dynamic GitHub Contribution Streak"
   />
 </p>
-
 <p align="center">
   <img width="75%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"/>
 </p>
 
 
-
-
-
-<!-- CONNECT WITH ME -->
-
-
-<!-- CONNECT WITH ME -->
-
 <h2 align="center">🌐 CONNECT WITH ME</h2>
-
-
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2500&pause=900&color=F0ABFC&center=true&vCenter=true&width=600&lines=Let's+Connect+And+Collaborate+%F0%9F%A4%9D;Open+To+Internships+%26+Opportunities+%F0%9F%9A%80;Always+Ready+To+Learn+And+Build+Together+%E2%9C%A8;Let's+Create+Innovative+Digital+Solutions+%F0%9F%92%BB"
     alt="Animated Connect Heading"
   />
 </p>
-
-
-
 <p align="center">
   <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"/>
 </p>
 
 
 <!-- SOCIAL ICONS -->
-
 <p align="center">
-
   <a href="https://github.com/sushreeelinas-builds">
     <img src="https://skillicons.dev/icons?i=github" width="42" alt="GitHub"/>
   </a>
@@ -522,19 +463,14 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
   <a href="mailto:sushreeelinas@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Email"/>
   </a>
-
 </p>
 
-<!-- ANIMATED DIVIDER -->
 
 <p align="center">
   <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"/>
 </p>
 
-<!-- PROFILE VIEWS -->
 
-
-<!-- ANIMATED FOOTER -->
 
 <p align="center">
   <img
@@ -542,15 +478,11 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
     alt="Animated Footer"
   />
 </p>
-
 <h3 align="center">
   🚀 Turning Ideas into Code. Transforming Code into Solutions. ✨
 </h3>
 
 
-
-
-<!-- ANIMATED PROFILE FOOTER -->
 
 <p align="center">
   <img
