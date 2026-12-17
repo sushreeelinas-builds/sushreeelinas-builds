@@ -425,12 +425,7 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
     alt="Most Used Languages"
   />
   &nbsp;
-  <img
-    width="38%"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=donut&theme=github_dark&hide_border=false&langs_count=8&border_color=30363d"
-    alt="Language Distribution"
-  />
+ 
 </p>
 
 
