@@ -446,6 +446,7 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 
 <!-- CONTRIBUTION STREAK -->
 
+
 <h3 align="center">🔥 CONTRIBUTION STREAK</h3>
 
 <p align="center">
@@ -457,13 +458,14 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
   <img
     width="55%"
     src="https://streak-stats.demolab.com?user=sushreeelinas-builds&theme=transparent&hide_border=true&background=090014&ring=BE185D&fire=F0ABFC&currStreakLabel=F0ABFC&sideLabels=BE185D&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A78BFA"
-    alt="GitHub Contribution Streak"
+    alt="Dynamic GitHub Contribution Streak"
   />
 </p>
 
 <p align="center">
   <img width="75%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"/>
 </p>
+
 
 
 
