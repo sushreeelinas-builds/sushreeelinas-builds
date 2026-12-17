@@ -413,19 +413,21 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 
 <!-- ROW 2 -->
 
+
 <p align="center">
   <img
     width="35%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=compact&theme=github_dark&hide_border=false&langs_count=8&border_color=30363d"
     alt="Most Used Languages"
   />
   &nbsp;
   <img
     width="35%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=donut&theme=github_dark&hide_border=true&langs_count=8"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=donut&theme=github_dark&hide_border=false&langs_count=8&border_color=30363d"
     alt="Language Distribution"
   />
 </p>
+
 
 
 
