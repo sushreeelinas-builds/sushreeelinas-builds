@@ -385,12 +385,6 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
   />
 </p>
 
-
-
-
-<!-- GITHUB ANALYTICS CARDS -->
-
-
 <!-- DEVELOPER STATISTICS -->
 
 <h3 align="center">✦ DEVELOPER STATISTICS ✦</h3>
@@ -420,10 +414,19 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 <!-- ROW 2 -->
 
 <p align="center">
-  <img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sushreeelinas-builds&theme=github_dark" alt="Repositories by Language"/>
+  <img
+    width="42%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=compact&theme=github_dark&hide_border=true&langs_count=8"
+    alt="Most Used Programming Languages"
+  />
   &nbsp;
-  <img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sushreeelinas-builds&theme=github_dark" alt="Most Used Languages"/>
+  <img
+    width="42%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=donut&theme=github_dark&hide_border=true&langs_count=8"
+    alt="Programming Language Distribution"
+  />
 </p>
+
 
 <!-- ANIMATED FOOTER -->
 
@@ -431,14 +434,6 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 <p align="center">
   <img width="60%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"/>
 </p>
-
-
-
-
-
-
-<!-- CONTRIBUTION STREAK -->
-
 
 <!-- CONTRIBUTION STREAK -->
 
