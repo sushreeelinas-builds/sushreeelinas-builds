@@ -399,34 +399,48 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=1000&color=F0ABFC&center=true&vCenter=true&width=650&lines=%E2%9C%A8+MY+CODING+JOURNEY+%7C+EVERY+COMMIT+MATTERS+%E2%9C%A8;Building+Consistency+Through+Code;Learning+%7C+Creating+%7C+Growing;Turning+Ideas+Into+Reality+%F0%9F%9A%80" alt="Animated Developer Statistics" />
 </p>
 
-<!-- ROW 1 -->
+
+<!-- ROW 1: GitHub Stats + Productive Time -->
 
 <p align="center">
-  <img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sushreeelinas-builds&theme=github_dark" alt="GitHub Statistics"/>
-  &nbsp;
-  <img width="38%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sushreeelinas-builds&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
+  <img
+    width="35%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sushreeelinas-builds&theme=github_dark"
+    alt="GitHub Statistics"
+  />
+  &nbsp;&nbsp;
+  <img
+    width="35%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sushreeelinas-builds&theme=github_dark&utcOffset=5.5"
+    alt="Productive Time"
+  />
 </p>
 
 <!-- PURPLE PINK DIVIDER -->
 
 <p align="center">
-  <img width="65%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"/>
+  <img
+    width="55%"
+    src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:090014,30:3B0764,65:BE185D,100:F0ABFC"
+  />
 </p>
 
-<!-- ROW 2 -->
-
-
+<!-- ROW 2: Programming Languages -->
 
 <p align="center">
   <img
-    width="38%"
-    height="200"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=compact&theme=github_dark&hide_border=false&langs_count=8&border_color=30363d&size_weight=0.5&count_weight=0.5"
+    width="35%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sushreeelinas-builds&layout=compact&theme=github_dark&hide_border=false&langs_count=8&card_width=300&border_color=30363d"
     alt="Most Used Languages"
   />
-  &nbsp;
- 
+  &nbsp;&nbsp;
+  <img
+    width="35%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sushreeelinas-builds&theme=github_dark"
+    alt="Most Commit Languages"
+  />
 </p>
+
 
 
 
