@@ -368,13 +368,14 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 <!-- PROFILE DETAILS -->
 
 
+
 <h3 align="center">✦ CONTRIBUTION OVERVIEW ✦</h3>
 
 <p align="center">
   <img
-    width="78%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sushreeelinas-builds&theme=tokyonight"
-    alt="GitHub Contribution Graph"
+    width="90%"
+    src="https://gitshine.com/graph?username=sushreeelinas-builds&bg_color=090014&color=F0ABFC&line=BE185D&point=F0ABFC&area=true&area_color=3B0764&hide_border=false&border_color=3B0764&custom_title=GitHub%20Contribution%20Activity&radius=12"
+    alt="GitHub Contribution Activity"
   />
 </p>
 
@@ -384,6 +385,7 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
     width="50%"
   />
 </p>
+
 
 <!-- DEVELOPER STATISTICS -->
 
