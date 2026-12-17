@@ -402,19 +402,21 @@ Modern hotel discovery interface featuring hotel exploration, filtering and resp
 
 <!-- ROW 1: GitHub Stats + Productive Time -->
 
+
 <p align="center">
   <img
     width="35%"
     src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sushreeelinas-builds&theme=github_dark"
-    alt="GitHub Statistics"
+    alt="Dynamic GitHub Statistics"
   />
   &nbsp;&nbsp;
   <img
     width="35%"
     src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sushreeelinas-builds&theme=github_dark&utcOffset=5.5"
-    alt="Productive Time"
+    alt="Dynamic Productive Time"
   />
 </p>
+
 
 <!-- PURPLE PINK DIVIDER -->
 
