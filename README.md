@@ -101,12 +101,10 @@
 <p align="center">
   <img src="https://img.shields.io/badge/02-AI%20%26%20Technology-1A1025?style=for-the-badge&labelColor=BE185D&color=1A1025" />
 </p>
-
-- 🤖 Explore AI, Machine Learning, and emerging technologies.
-- 🧠 Apply data-driven approaches to solve real-world problems.
-- 🔗 Integrate APIs, databases, and intelligent backend systems.
-- 🚀 Continuously learn and experiment with innovative solutions.
-
+- 🤖 Explore AI, Machine Learning, and Deep Learning.
+- 📊 Build data-driven models and intelligent solutions.
+- 🧠 Apply Python, Pandas, and NumPy to real-world problems.
+- 🚀 Continuously learn and experiment with emerging AI technologies.
 </td>
 </tr>  
 </tr>
