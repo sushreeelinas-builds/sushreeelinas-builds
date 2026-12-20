@@ -89,10 +89,11 @@
   <img src="https://img.shields.io/badge/01-Web%20Development-1A1025?style=for-the-badge&labelColor=3B0764&color=1A1025" />
 </p>
 
-- 🌐 Craft responsive and dynamic web applications.
-- ⚡ Develop full-stack solutions using modern technologies.
-- 🎨 Design clean, intuitive, and user-friendly interfaces.
-- 🚀 Turn creative ideas into functional digital experiences.
+- 💻 Build responsive and dynamic web applications.
+- ⚡ Develop full-stack solutions with modern technologies.
+- 🎨 Create clean and user-friendly interfaces.
+- 🤖 Explore AI/ML and innovative solutions.
+- 🚀 Turn ideas into impactful digital experiences.
 
 </td>
 <td width="50%" valign="top">
