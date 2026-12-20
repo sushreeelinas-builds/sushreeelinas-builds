@@ -90,10 +90,10 @@
 </p>
 
 - 💻 Build responsive and dynamic web applications.
-- ⚡ Develop full-stack solutions with modern technologies.
-- 🎨 Create clean and user-friendly interfaces.
-- 🤖 Explore AI/ML and innovative solutions.
-- 🚀 Turn ideas into impactful digital experiences.
+- ⚡ Develop end-to-end full-stack web solutions.
+- 🎨 Design modern and user-friendly interfaces.
+- 🔧 Build robust backends and REST APIs.
+- 🚀 Create scalable and impactful web experiences.
 
 </td>
 <td width="50%" valign="top">
