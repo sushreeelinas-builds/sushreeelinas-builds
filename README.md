@@ -90,9 +90,9 @@
 </p>
 
 - 💻 Build responsive and dynamic web applications using React.js.
-- ⚡ Develop end-to-end full-stack applications using JavaScript and Python.
+- ⚡ Develop end-to-end full-stack web solutions using React.js and Python.
 - 🎨 Design modern, responsive, and user-friendly interfaces.
-- 🔧 Develop robust backends and RESTful APIs using Node.js, Express.js, and Django (Python).
+- 🔧 Build robust backends and RESTful APIs using Python and Django.
 - 🚀 Create scalable, secure, and impactful web experiences.
 
 </td>
