@@ -88,12 +88,11 @@
 <p align="center">
   <img src="https://img.shields.io/badge/01-Web%20Development-1A1025?style=for-the-badge&labelColor=3B0764&color=1A1025" />
 </p>
-
-- 💻 Build responsive and dynamic web applications using React.js.
-- ⚡ Develop end-to-end full-stack web solutions using React.js and Python.
-- 🎨 Design modern, responsive, and user-friendly interfaces.
-- 🔧 Build robust backends and RESTful APIs using Python and Django.
-- 🚀 Create scalable, secure, and impactful web experiences.
+- 💻 Develop responsive web applications using React.js.<br>
+- ⚡ Build full-stack solutions with React.js and Python.<br>
+- 🎨 Create modern, user-friendly UI/UX designs.<br>
+- 🔧 Develop secure REST APIs using Python and Django.<br>
+- 🚀 Deliver scalable, high-performance web solutions.
 
 </td>
 <td width="50%" valign="top">
